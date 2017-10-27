@@ -1,4 +1,4 @@
-## Hoe geimplementeerd?
+## Hoe geïmplementeerd?
 Working on it.
 
 ## Wat werkt en wat werkt niet?
