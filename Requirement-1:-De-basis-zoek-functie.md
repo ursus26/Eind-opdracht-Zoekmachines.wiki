@@ -1,8 +1,8 @@
-# Hoe geimplementeerd?
+## Hoe geimplementeerd?
 Working on it.
 
-# Wat werkt en wat werkt niet?
+## Wat werkt en wat werkt niet?
 Working on it.
 
-# Evaluatie van kwaliteit
+## Evaluatie van kwaliteit
 Working on it.
