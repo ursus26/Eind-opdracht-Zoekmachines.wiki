@@ -16,3 +16,7 @@
 * [Requirement 5: Faceted search](https://github.com/ursus26/Eind-opdracht-Zoekmachines/wiki/Requirement-5:-Faceted-search)
 * [Requirement 6: Evaluatie](https://github.com/ursus26/Eind-opdracht-Zoekmachines/wiki/Requirement-6:-Evaluatie)
 * [Requirement 7: Ranking veranderen](https://github.com/ursus26/Eind-opdracht-Zoekmachines/wiki/Requirement-7:-Ranking-veranderen)
+
+## Algemene informatie
+Voor deze zoekmachine is de dataset van goeievraag.nl gebruikt, die [hier](http://maartenmarx.nl/teaching/zoekmachines/Data/) te vinden is. De dataset bevat 4 bestanden: een met de vragen, een met de antwoorden, een met categorieën en een met de gebruikers. Het format van deze bestanden is een csv.  
+Voor de implementatie van de zoekmachine hebben wij voor de backend gebruik gemaakt van Json, Elastic Search en Python - Flask. Voor de frontend hebben we gebruik gemaakt van HMTL & CSS (en bootstrap als hulpmiddel).
