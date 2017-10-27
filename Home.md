@@ -11,8 +11,8 @@
 ## Inhoud
 * [Requirement 1: De basis zoek functie](https://github.com/ursus26/Eind-opdracht-Zoekmachines/wiki/Requirement-1:-De-basis-zoek-functie)
 * [Requirement 2: Advanced search](https://github.com/ursus26/Eind-opdracht-Zoekmachines/wiki/Requirement-2:-Advanced-search)
-* [Requirement 3: Wordcloud] (https://github.com/ursus26/Eind-opdracht-Zoekmachines/wiki/Requirement-3:-Wordcloud)
-* [Requirement 4: Timeline] (https://github.com/ursus26/Eind-opdracht-Zoekmachines/wiki/Requirement-4:-Timeline)
-* [Requirement 5: Faceted search] (https://github.com/ursus26/Eind-opdracht-Zoekmachines/wiki/Requirement-5:-Faceted-search)
-* [Requirement 6: Evaluatie] (https://github.com/ursus26/Eind-opdracht-Zoekmachines/wiki/Requirement-6:-Evaluatie)
-* [Requirement 7: Ranking veranderen] (https://github.com/ursus26/Eind-opdracht-Zoekmachines/wiki/Requirement-7:-Ranking-veranderen)
+* [Requirement 3: Wordcloud](https://github.com/ursus26/Eind-opdracht-Zoekmachines/wiki/Requirement-3:-Wordcloud)
+* [Requirement 4: Timeline](https://github.com/ursus26/Eind-opdracht-Zoekmachines/wiki/Requirement-4:-Timeline)
+* [Requirement 5: Faceted search](https://github.com/ursus26/Eind-opdracht-Zoekmachines/wiki/Requirement-5:-Faceted-search)
+* [Requirement 6: Evaluatie](https://github.com/ursus26/Eind-opdracht-Zoekmachines/wiki/Requirement-6:-Evaluatie)
+* [Requirement 7: Ranking veranderen](https://github.com/ursus26/Eind-opdracht-Zoekmachines/wiki/Requirement-7:-Ranking-veranderen)
