@@ -1,7 +1,7 @@
 ## Information needs
 Voor het evalueren van onze zoekmachine zijn de volgende information needs & queries opgesteld:
-<Query> prijs uitlaten honden</Query>
-<Destription> 'ik wil weten hoeveel mensen ongeveer vragen voor het uitlaten van honden. De prijs moet in de vraag staan, samen met de leeftijd en het gaat over het uitlaten van honden'</Destription>
+**Query:** prijs uitlaten honden
+**Beschrijving:" 'ik wil weten hoeveel mensen ongeveer vragen voor het uitlaten van honden. De prijs moet in de vraag staan, samen met de leeftijd en het gaat over het uitlaten van honden'</Destription>
 
 <Query> Hoge gebouwen Nederland</Query>
 <Destription> 'Ik wil weten welke hoge gebouwen er in Nederland staan. In de vraag moet een gebouw staan met de vraag naar de hoogte, of een vraag naar de hoogte van een gebouw. '</Destription>
