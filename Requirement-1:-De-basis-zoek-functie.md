@@ -11,4 +11,4 @@ De resultaten van Elastic Search worden daarna via python weer doorgegeven aan d
 Alles wat er van een basis zoekfunctie verwacht wordt werkt. Er kan gezocht worden met boolean operators, er is een overzichtelijke SERP (met de datum, titel en beschrijving) en er kan worden doorgeklikt naar de volledige pagina over een bepaal resultaat.
 
 ## Evaluatie van kwaliteit
-Elastic Search brengt top resultaten.
+Elastic Search zorgt voor erg goede resultaten. Daarnaast is de SERP overzichtelijk gebleven door niet gelijk de antwoorden te laten zien (aangezien sommige vragen meer dan 15 antwoorden hebben, en dit dan een erg lange pagina zou worden). Wij zijn erg tevreden met het resultaat.
