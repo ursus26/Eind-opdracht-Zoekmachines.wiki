@@ -27,4 +27,4 @@ Voor het evalueren van onze zoekmachine zijn de volgende information needs & que
 ![Kappa](https://i.imgur.com/cPTpHyz.png)
 
 ## Average Precision
-Working on it.
+![Precision](https://i.imgur.com/K14Yv8G.jpg)
