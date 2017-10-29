@@ -9,5 +9,5 @@ Er is gekozen om geen gebruik te maken van de IDF of feature selection, aangezie
 Daarnaast zijn de posities van de wordcloud vastgesteld in de HTML. Het woord met de hoogste TF staat nu bijvoorbeeld altijd op de 4e plek. Echter hoeven er op deze manier geen extra modules te worden geïmporteerd, en hoeft de wordcloud niet opgeslagen te worden in een .png om vervolgens weer ingeladen te worden in de HTML, wat de pagina relatief snel maakt.
 
 ## Evaluatie van kwaliteit
-Wij zijn vrij tevreden met het resultaat. De wordcloud laat over het algemeen goed zien waar de antwoorden over gaan.
+Wij zijn vrij tevreden met het resultaat. De wordcloud laat over het algemeen goed zien waar de antwoorden over gaan doordat er alleen is gekozen door de TF te gebruiken. Het enige waar we niet helemaal tevreden over zijn is dat de posities van woorden in de wordcloud hetzelfde zijn bij elke vraag, maar qua performance was dit te beste optie.
 
