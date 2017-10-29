@@ -33,7 +33,7 @@ K = (0,86 - 0,67) / (1 - 0,67) = 0,57
 De zoekmachine heeft een kappa score van 0,57.   
 
 ## Average Precision
-![Precision](https://i.imgur.com/K14Yv8G.jpg)  
+![Precision](https://i.imgur.com/e7KD0SE.jpg)  
 De average precision die uit de bovenstaande grafiek volgt is 0,7.
 
 ## Conclusies
