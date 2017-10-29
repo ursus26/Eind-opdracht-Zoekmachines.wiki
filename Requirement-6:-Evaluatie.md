@@ -37,4 +37,7 @@ De zoekmachine heeft een kappa score van 0,57.
 De average precision die uit de bovenstaande grafiek volgt is 0,7.
 
 ## Conclusies
-De Kappa score is aan de lage kant terwijl de average precision goed is. De kappa is laag omdat het vrij moeilijk is om van de resultaten te beoordelen of deze wel of niet nuttig zijn. Aangezien de vragen en de antwoorden erg uiteen lopen is het moeilijk om het eens te zijn over dat hetzelfde resultaat nuttig is. De ene judge is strenger dan de andere is.
+De Kappa score is aan de lage kant terwijl de average precision goed is. De kappa is laag omdat het vrij moeilijk is om van de resultaten te beoordelen of deze wel of niet nuttig zijn. Aangezien de vragen en de antwoorden erg uiteen lopen is het moeilijk om het eens te zijn over dat hetzelfde resultaat nuttig is. De ene judge is strenger dan de andere is. MRS stelt dat: _"though the precise cutoffs depend on the purposes for which the data will be used"_. Aangezien goeievraag een database heeft waar gebruikers zelf de vragen en antwoorden kunnen submitten is het lastig om antwoorden te krijgen op queries, lastiger als bijvoorbeeld wikipedia. Deze goeievraag zoekmachine is dan ook niet gebouwd om feitelijke kennis uit te halen, waardoor wij vrij tevreden zijn met de kappa en de average precision.
+
+## Veranderen van ranking
+We hebben de ranking veranderd naar een ranking van meest recent gestelde vragen naar oudere vragen. De kappa score en precision kelderen hierdoor naar beneden. We kwamen uit op een kappa van 0,2 en een average precision van ongeveer 0,4. Hieruit blijkt dat het belangrijk is om een goede ranking in de zoekmachine te hebben. Op datum sorteren zorgt vaak niet voor het tonen van de resultaten die een gebruiker wilt zien.
