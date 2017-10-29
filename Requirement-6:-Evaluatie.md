@@ -25,9 +25,8 @@ Voor het evalueren van onze zoekmachine zijn de volgende information needs & que
 
 ## Kappa
 | | Yes | No | Total|
-| ------------- | ------------- |
-| Yes | Content Cell  |
-| No | Content Cell  |
+| Yes | Content Cell  | |
+| No | Content Cell  | |
 
 ## Average Precision
 Working on it.
