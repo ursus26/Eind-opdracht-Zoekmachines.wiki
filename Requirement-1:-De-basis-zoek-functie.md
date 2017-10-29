@@ -1,5 +1,5 @@
 ## Hoe geïmplementeerd?
-Voor de basis zoekfunctie is als front end een zelf geschreven HTML pagina gebruikt en als backend Elastic Search. De app.py haalt de query uit de HTML en geeft deze door aan Elastic Search. De .csv bestanden zijn omgezet naar .json bestanden, zodat Elastic Search deze kan gebruiken. Elastic Search gebruikt dan zijn Relevance Scoring om relevante resultaten voor de query te geven.
+Voor de basis zoekfunctie is als _frontend_ een zelf geschreven HTML pagina gebruikt en als _backend_ Elastic Search. De app.py haalt de query uit de HTML en geeft deze door aan Elastic Search. De .csv bestanden zijn omgezet naar .json bestanden, zodat Elastic Search deze kan gebruiken. Elastic Search gebruikt dan zijn Relevance Scoring om relevante resultaten voor de query te geven.
 
 Er kan bij het zoeken gekozen worden om op de titel of om op de beschrijving te zoeken. Er is gekozen om er dus een soort van forum style zoekmachine van te maken. Je zoekt dus niet door de antwoorden van de vragen heen maar door de titel of beschrijving.
 
