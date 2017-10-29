@@ -3,7 +3,7 @@ Bij elke zoekopdracht verschijnt er onderin een timeline. In deze timeline is te
 _**moet nog bij hoe deze geprogrammeerd is**_
 
 ## Wat werkt en wat werkt niet?
-De timeline werkt altijd. Soms is deze alleen leeg, als er bijvoorbeeld geen query resultaten zijn. Het enige jammere aan de timeline is dat er alleen data van tussen 2009 en 2011 beschikbaar is. Hierdoor is de timeline vrij kort. 
+De timeline werkt altijd. Soms is deze alleen leeg, als er bijvoorbeeld geen query resultaten zijn. Het enige jammere aan de timeline is dat er alleen data van tussen 2009 en 2011 beschikbaar is. Hierdoor is de timeline vrij kort. Echter is dit iets wat te maken heeft met de aangeleverde data, waardoor wij hier niet veel aan kunnen doen. 
 
 ## Evaluatie van kwaliteit
-Working on it.
+Wij zijn erg tevreden. De timeline doet wat hij moet doen.
