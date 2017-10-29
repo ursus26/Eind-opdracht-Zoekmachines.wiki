@@ -25,6 +25,16 @@ Voor het evalueren van onze zoekmachine zijn de volgende information needs & que
 
 ## Kappa
 ![Kappa](https://i.imgur.com/cPTpHyz.png)
+P(a) = (17 + 26) / 50 =  0,86
+P(non relevant) = (39 + 40)/(50 + 50) = 0,79
+P(relevant) = (11 + 10) / (50 + 50) = 0,21
+P(e) = 0,79^2 + 0,21^2 = 0,67
+K = (0,86 - 0,67) / (1 - 0,67) = 0,57
+De zoekmachine heeft een kappa score van 0,57. 
 
 ## Average Precision
 ![Precision](https://i.imgur.com/K14Yv8G.jpg)
+De average precision die uit de bovenstaande grafiek volgt is 0,7.
+
+## Conclusies
+De Kappa score is aan de lage kant terwijl de average precision goed is. De kappa is laag omdat het vrij moeilijk is om van de resultaten te beoordelen of deze wel of niet nuttig zijn. Aangezien de vragen en de antwoorden erg uiteen lopen is het moeilijk om het eens te zijn over dat hetzelfde resultaat nuttig is. De ene judge is strenger dan de andere is.
