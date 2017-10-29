@@ -1,8 +1,2 @@
 ## Hoe geïmplementeerd?
-Working on it.
-
-## Wat werkt en wat werkt niet?
-Working on it.
-
-## Evaluatie van kwaliteit
-Working on it.
+Helaas is het ons niet gelukt om deze functionaliteit te implementeren. De documentatie gaf niet duidelijk aan hoe het precies werkte. Een documentatie met hoe het precies te implementeren valt zonder gebruik te maken van kibana ontbrak helaas.
